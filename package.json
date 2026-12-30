@@ -1,0 +1,10 @@
+{
+  "name": "unknown-is-not-zero",
+  "version": "1.0.0",
+  "description": "Small functions for cost calculators: blank isn't zero, and round once at the end.",
+  "type": "module",
+  "main": "index.js",
+  "scripts": { "test": "node --test" },
+  "license": "MIT",
+  "author": "Umer Mehmood"
+}
